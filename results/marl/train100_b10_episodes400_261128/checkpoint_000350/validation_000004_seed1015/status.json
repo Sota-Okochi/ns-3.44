@@ -1,0 +1,9 @@
+{
+  "returncode": 0,
+  "error": null,
+  "seconds": 11234.989659129991,
+  "terminal": true,
+  "transitions": 4,
+  "max_rss_kib": 1433032,
+  "valid": true
+}
